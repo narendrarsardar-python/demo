@@ -1,0 +1,27 @@
+<<<<<<< HEAD
+{
+    "builds": [
+        {
+            "src": "sandipweb/wsgi.py",
+            "use": "@vercel/python",
+            "config": { "runtime": "python3.9" }
+        }
+    ],
+    "routes": [
+        { "src": "/(.*)", "dest": "sandipweb/wsgi.py" }
+    ]
+}
+=======
+{
+    "builds": [
+        {
+            "src": "sandipweb/wsgi.py",
+            "use": "@vercel/python",
+            "config": { "runtime": "python3.9" }
+        }
+    ],
+    "routes": [
+        { "src": "/(.*)", "dest": "sandipweb/wsgi.py" }
+    ]
+}
+>>>>>>> 849ae80 (Initial commit)
